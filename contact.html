@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>お問い合わせ — Bluebells</title>
+  <meta name="description" content="Bluebellsへのお問い合わせはこちらから。日本ブランドのEC販売に関するご質問をお待ちしています。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a class="logo" href="index.html">Bluebells</a>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="about.html">会社概要</a></li>
+        <li><a href="brands.html">取扱いブランド</a></li>
+        <li><a href="contact.html" class="active">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Page hero -->
+    <section class="hero" style="padding: 6rem 0 4rem;">
+      <div class="hero-inner">
+        <p class="hero-label">Contact</p>
+        <h1 style="font-size: clamp(2.5rem, 6vw, 4.5rem);">お問い合わせ</h1>
+        <p class="hero-tagline">ご質問・ご相談はお気軽にどうぞ。</p>
+      </div>
+    </section>
+
+    <!-- Contact section -->
+    <section>
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- Info -->
+          <div class="contact-info">
+            <p class="section-label">Get in touch</p>
+            <h2 style="font-size: 1.8rem;">ご連絡先</h2>
+            <div class="divider"></div>
+            <p>
+              取扱いブランドについてのご質問、海外配送のご相談、
+              その他お気軽にご連絡ください。
+              通常2営業日以内にご返信いたします。
+            </p>
+            <p style="margin-top: 1.5rem;">
+              <strong style="color: #1c1c1c; font-weight: 500;">メール</strong><br>
+              <a href="mailto:bluebellcellar@gmail.com">bluebellcellar@gmail.com</a>
+            </p>
+            <p style="margin-top: 1rem;">
+              <strong style="color: #1c1c1c; font-weight: 500;">対応言語</strong><br>
+              日本語・English
+            </p>
+            <p style="margin-top: 1rem;">
+              <strong style="color: #1c1c1c; font-weight: 500;">対応エリア</strong><br>
+              アジア各国
+            </p>
+          </div>
+
+          <!-- Form -->
+          <div>
+            <p class="section-label">Message</p>
+            <h2 style="font-size: 1.8rem;">メッセージを送る</h2>
+            <div class="divider"></div>
+            <form
+              class="contact-form"
+              action="mailto:bluebellcellar@gmail.com"
+              method="POST"
+              enctype="text/plain"
+            >
+              <input type="text" name="name" placeholder="お名前 / Name" required />
+              <input type="email" name="email" placeholder="メールアドレス / Email" required />
+              <input type="text" name="subject" placeholder="件名 / Subject" />
+              <textarea name="body" placeholder="メッセージ / Message"></textarea>
+              <button type="submit" class="btn">送信する</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="footer-logo">Bluebells</p>
+      <p>&copy; 2026 Bluebells. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
